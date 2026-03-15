@@ -1,0 +1,157 @@
+.transactions-list {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transactions-empty {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.transactions-empty .empty-icon {
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.transactions-empty p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.empty-hint {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.transaction-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  gap: 12px;
+  transition: all 0.2s;
+}
+
+.transaction-item:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tx-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tx-icon.send {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.tx-icon.receive {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.tx-icon.swap {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.tx-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.tx-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.tx-type {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.tx-status {
+  display: flex;
+  align-items: center;
+}
+
+.status-confirmed {
+  color: #059669;
+}
+
+.status-pending {
+  color: #f59e0b;
+}
+
+.status-failed {
+  color: #dc2626;
+}
+
+.tx-address {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: monospace;
+}
+
+.tx-notes {
+  font-size: 12px;
+  color: #475569;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.tx-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.tx-amount-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.tx-amount {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.tx-amount.send {
+  color: #dc2626;
+}
+
+.tx-amount.receive {
+  color: #059669;
+}
+
+.tx-amount.swap {
+  color: #2563eb;
+}
+
+.tx-currency {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+}
